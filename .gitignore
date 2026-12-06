@@ -1,0 +1,11 @@
+# Keep the datasets/ directory in the repo, but ignore everything inside it
+datasets/*
+!datasets/.gitkeep
+
+# Same for checkpoints (.pth) and run outputs
+models/*
+!models/.gitkeep
+results/*
+!results/.gitkeep
+
+__pycache__/
